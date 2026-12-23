@@ -9,6 +9,7 @@ const manifest = JSON.parse(read('extension/manifest.json'))
 if (manifest.version !== JSON.parse(read('package.json')).version) throw Error('Version mismatch')
 const files = {}, source = {}
 const add = path => source[path] = read(path)
+add('LICENSE')
 for (const path of ['package.json','package-lock.json','.npmrc','README.md','CHANGELOG.md','THIRD_PARTY.md','extension/build.mjs','extension/check.mjs']) add(path)
 for (const name of ['position','contrast','engine','teach','board-frame']) {
   if (name !== 'board-frame') add('src/'+name+'.ts')

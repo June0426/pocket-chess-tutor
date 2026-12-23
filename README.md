@@ -6,7 +6,7 @@
 
 ## 安装 2.0.3
 
-1. 下载 [扩展安装 ZIP](packages/pocket-chess-tutor-extension-v2.0.3.zip)（在 GitHub 文件页点击 Download raw file），解压到固定文件夹。打开后应能直接看到 manifest.json。不要加载整个仓库或内层的 source.zip。
+1. 下载 [扩展安装 ZIP](https://github.com/June0426/pocket-chess-tutor/releases/download/v2.0.3/pocket-chess-tutor-extension-v2.0.3.zip)，解压到固定文件夹。打开后应能直接看到 manifest.json。不要加载整个仓库或内层的 source.zip。
 2. 在桌面 Chrome 打开 `chrome://extensions`，或在 Edge 打开 `edge://extensions`。开启开发者模式，选择“加载已解压的扩展程序”，选中上一步的文件夹。
 3. 刷新已经打开的谜题页面。更新时请保留一份扩展，重新加载后再刷新页面。
 
@@ -47,4 +47,4 @@ node extension/check.mjs --offline --i6EKz
 
 ## 第三方与许可
 
-Stockfish.js 使用 GPLv3，chess.js 使用 BSD-2-Clause，CBurnett 棋子沿用原工程的 GPLv3 使用方式。参见 [署名、对应源码和许可说明](THIRD_PARTY.md)及[版本记录](CHANGELOG.md)。本次整理未新增项目授权。
+本项目采用 [GNU GPL 第 3 版](LICENSE)（仅限该版本，GPL-3.0-only），不提供担保。第三方组件保留各自的许可和署名。Stockfish.js 使用 GPLv3，chess.js 使用 BSD-2-Clause，CBurnett 棋子按 GPLv3 使用。参见 [署名、对应源码和许可说明](THIRD_PARTY.md)及[版本记录](CHANGELOG.md)。

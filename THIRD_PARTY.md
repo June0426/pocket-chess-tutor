@@ -1,8 +1,8 @@
 # 来源、授权记录与对应源码
 
-原工程 package.json 对原项目标注 GPL-3.0-only，原有声明如下。本次独立整理保留既有声明，不对新增整理材料另行选择许可证。
+口袋棋师浏览器扩展及本项目原创材料采用 GNU GPL 第 3 版（GPL-3.0-only）。第三方材料保留各自的授权及版权声明。
 
-This application is distributed under the GNU GPL v3. No warranty.
+This application is distributed under the GNU GPL version 3 only. No warranty.
 License text: licenses/GPL-3.0.txt (repository: public/licenses/GPL-3.0.txt).
 
 扩展源码、构建脚本、测试和锁文件位于安装目录 source.zip。解压后按 README.md 构建。引擎二进制由 npm ci 按锁定版本和完整性摘要获取。再分发时请保留署名、许可和构建材料，并确保接收者在下载位置可以免费取得对应源码，包括下列引擎源代码和构建脚本。如上游链接失效，分发者需提供等效副本。
