@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "口袋棋师 · Lichess 谜题讲解",
+  "version": "2.0.3",
+  "minimum_chrome_version": "116",
+  "permissions": ["offscreen"],
+  "description": "记录普通谜题错着，在独立棋盘中用中文分析。",
+  "background": {
+    "service_worker": "relay.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://lichess.org/training",
+        "https://lichess.org/training/*",
+        "https://lichess.org/*/training",
+        "https://lichess.org/*/training/*"
+      ],
+      "js": [
+        "capture.js"
+      ]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "panel.html"
+      ],
+      "matches": [
+        "https://lichess.org/*"
+      ]
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  }
+}

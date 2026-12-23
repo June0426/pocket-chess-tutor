@@ -1,0 +1,20 @@
+{
+  "name": "pocket-chess-tutor",
+  "version": "2.0.3",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node extension/build.mjs",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "chess.js": "1.4.0",
+    "stockfish": "19.0.2"
+  },
+  "devDependencies": {
+    "fflate": "0.8.2",
+    "playwright-core": "1.58.2",
+    "vitest": "4.1.0",
+    "esbuild": "0.27.7"
+  }
+}
